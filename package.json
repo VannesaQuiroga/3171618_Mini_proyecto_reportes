@@ -1,0 +1,20 @@
+{
+  "name": "console-report",
+  "version": "1.0.0",
+  "description": "Utilidad de consola que genera un reporte textual a partir de registros en memoria",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "report": "node report.js"
+  },
+  "keywords": [
+    "report",
+    "console",
+    "sales",
+    "expenses"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
